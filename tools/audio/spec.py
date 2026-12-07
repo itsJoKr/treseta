@@ -60,15 +60,36 @@ def voice_lines():
     return lines
 
 
+def greeting_lines():
+    """§23.2 partner-pick greetings: 3 per partner character, each in that character's persona voice."""
+    with open(DOC, encoding="utf-8") as fh:
+        text = fh.read()
+    block = _section(text, "### 23.2 Greetings", "Files: barba")
+    lines = []
+    for cells in _rows(block):
+        if len(cells) < 6 or not cells[0].isdigit():
+            continue
+        num, lid, char, persona, tts, gloss = cells[0], _unbacktick(cells[1]), cells[2], cells[3].strip(), _unbacktick(cells[4]), cells[5]
+        assert persona in PERSONAS, (lid, persona)
+        m = re.match(r"^\[([^\]]+)\]", tts)
+        lines.append({
+            "num": int(num), "id": lid, "personas": [persona], "character": char, "tts": tts,
+            "subtitle": _TAG_RE.sub("", tts).strip(), "gloss": gloss.strip('"'),
+            "tag": m.group(1) if m else None,
+        })
+    assert len(lines) == 18, f"expected 18 greetings (§23.2), parsed {len(lines)}"
+    return lines
+
+
 def voice_jobs():
-    """(persona, line) pairs: barba 52, gazda 52, mali 54 = 158."""
+    """(persona, line) pairs: §9.3 barba 52, gazda 52, mali 54 = 158, plus 18 §23.2 greetings = 176."""
     jobs = []
-    lines = voice_lines()
+    lines = voice_lines() + greeting_lines()
     for persona in PERSONAS:
         for ln in lines:
             if persona in ln["personas"]:
                 jobs.append((persona, ln))
-    assert len(jobs) == 158, len(jobs)
+    assert len(jobs) == 176, len(jobs)
     return jobs
 
 
@@ -100,7 +121,7 @@ def sfx_path(sid):
 
 
 if __name__ == "__main__":
-    for ln in voice_lines():
+    for ln in voice_lines() + greeting_lines():
         print(ln["num"], ln["id"], ln["personas"], repr(ln["tts"]))
     for s in sfx_items():
         print(s["id"], s["duration"], s["loop"], s["kind"], s["prompt"][:60])

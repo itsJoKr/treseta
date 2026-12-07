@@ -438,17 +438,53 @@ input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: calc(
 .pick h1 { font-family: var(--head); font-size: calc(64 * var(--u)); color: var(--cream); text-shadow: 0 3px 10px #000; margin: 0; }
 .pick .pick-sub { font-family: var(--head); font-size: calc(26 * var(--u)); color: var(--cream2); text-shadow: 0 2px 6px #000; display: flex; align-items: center; gap: calc(14 * var(--u)); }
 .pick .pick-sub img { width: calc(64 * var(--u)); height: calc(64 * var(--u)); border-radius: 50%; border: calc(3 * var(--u)) solid #B5452B; object-fit: cover; }
-.pick-row { display: flex; gap: calc(18 * var(--u)); flex-wrap: wrap; justify-content: center; max-width: calc(1500 * var(--u)); }
-.pcard { width: calc(230 * var(--u)); background: linear-gradient(#F3E6C8, #E6D2A8); color: var(--ink); border-radius: calc(14 * var(--u)); padding: calc(16 * var(--u)); display: flex; flex-direction: column; align-items: center; gap: calc(8 * var(--u)); border: calc(3 * var(--u)) solid var(--ochre-d); box-shadow: 0 10px 24px rgba(0,0,0,0.55); position: relative; transition: transform 0.15s; }
-.pcard.valid { cursor: pointer; }
-.pcard.valid:hover { transform: translateY(calc(-8 * var(--u))); border-color: var(--ochre); }
-.pcard.chosen { border-color: #2F5D7C; box-shadow: 0 0 0 calc(4 * var(--u)) #2F5D7C, 0 10px 24px rgba(0,0,0,0.55); }
-.pcard .portrait { width: calc(140 * var(--u)); height: calc(140 * var(--u)); border-color: #2F5D7C; }
-.pcard .pname { font-family: var(--head); font-weight: 800; font-size: calc(24 * var(--u)); text-align: center; }
-.pcard .pperk { font-family: var(--head); font-weight: 700; font-size: calc(19 * var(--u)); color: #2F5D7C; text-align: center; }
-.pcard .pdesc { font-family: var(--body); font-size: calc(16 * var(--u)); text-align: center; line-height: 1.25; min-height: calc(60 * var(--u)); }
-.pcard .pstate { position: absolute; inset: 0; border-radius: calc(12 * var(--u)); background: rgba(30,18,10,0.66); color: var(--cream); display: flex; align-items: flex-end; justify-content: center; padding-bottom: calc(18 * var(--u)); font-family: var(--head); font-size: calc(20 * var(--u)); text-align: center; }
-.pcard.locked .portrait img { filter: grayscale(1) brightness(0.45); }
+/* §23.1 faces on the left, the chosen one's details on the right */
+.pick { gap: calc(16 * var(--u)); padding: calc(20 * var(--u)) calc(40 * var(--u)); }
+.pick-body { display: flex; align-items: stretch; gap: calc(36 * var(--u)); }
+.pick-faces { display: grid; grid-template-columns: repeat(3, calc(200 * var(--u))); gap: calc(26 * var(--u)) calc(18 * var(--u)); align-content: center; }
+.pface { position: relative; display: flex; flex-direction: column; align-items: center; background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; transition: transform 0.15s; -webkit-tap-highlight-color: transparent; }
+.pface:hover { transform: translateY(calc(-6 * var(--u))); }
+.pface:focus-visible { outline: none; }
+.pface:focus-visible .portrait { box-shadow: 0 0 0 calc(4 * var(--u)) var(--cream), 0 calc(8 * var(--u)) calc(22 * var(--u)) rgba(0,0,0,0.6); }
+.pface .portrait { width: calc(164 * var(--u)); height: calc(164 * var(--u)); border-color: var(--adriatic); transition: box-shadow 0.15s, filter 0.2s, border-color 0.15s; }
+.pface .nameplate { font-size: calc(22 * var(--u)); background: linear-gradient(#3D6F92, var(--adriatic)); }
+.pface.busy .portrait { border-color: var(--terracotta); }
+.pface.busy .nameplate { background: linear-gradient(var(--terracotta), var(--terracotta-d)); }
+.pface.locked .portrait img { filter: grayscale(1) brightness(0.42); }
+.pface.locked .nameplate, .pface.persona .nameplate { background: linear-gradient(#5A4636, #3B2C20); color: var(--cream2); }
+.pface.persona .portrait img { filter: grayscale(0.55) brightness(0.7); }
+.pface .ptag { position: absolute; top: calc(4 * var(--u)); left: 50%; transform: translateX(-50%); white-space: nowrap; font-family: var(--head); font-weight: 700; font-size: calc(16 * var(--u)); letter-spacing: 0.04em; text-transform: uppercase; color: var(--cream); background: rgba(30,18,10,0.85); border: calc(1.5 * var(--u)) solid rgba(217,164,65,0.6); border-radius: 99px; padding: calc(1 * var(--u)) calc(10 * var(--u)) calc(2 * var(--u)); }
+.pface.busy .ptag { border-color: var(--terracotta); }
+.pface.sel .portrait { border-color: var(--ochre); box-shadow: 0 0 0 calc(5 * var(--u)) rgba(217,164,65,0.55), 0 0 calc(30 * var(--u)) rgba(217,164,65,0.45), 0 calc(8 * var(--u)) calc(22 * var(--u)) rgba(0,0,0,0.6); }
+.pface.sel { transform: translateY(calc(-4 * var(--u))); }
+.pface.chosen .portrait { border-color: var(--cream); }
+.talking.portrait, .pface.talking .portrait { animation: talk 0.42s ease-in-out infinite alternate; }
+@keyframes talk { from { box-shadow: 0 0 0 calc(4 * var(--u)) rgba(217,164,65,0.5), 0 0 calc(18 * var(--u)) rgba(217,164,65,0.35); } to { box-shadow: 0 0 0 calc(9 * var(--u)) rgba(217,164,65,0.25), 0 0 calc(36 * var(--u)) rgba(217,164,65,0.6); } }
+
+.pick-detail { width: calc(660 * var(--u)); min-height: calc(560 * var(--u)); padding: calc(26 * var(--u)) calc(30 * var(--u)) calc(22 * var(--u)); display: flex; flex-direction: column; gap: calc(14 * var(--u)); }
+.pd-body { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: calc(14 * var(--u)); position: relative; z-index: 1; }
+.pick-hint { flex: 1; display: flex; align-items: center; justify-content: center; text-align: center; font-family: var(--head); font-style: italic; font-size: calc(30 * var(--u)); color: var(--cream2); opacity: 0.85; padding: 0 calc(30 * var(--u)); }
+.pd-head { display: flex; align-items: center; gap: calc(22 * var(--u)); }
+.pd-head .portrait.big { width: calc(150 * var(--u)); height: calc(150 * var(--u)); flex: none; border-color: var(--ochre); }
+.pd-head .portrait.big.busy { border-color: var(--terracotta); }
+.pd-head .portrait.big.locked img { filter: grayscale(1) brightness(0.5); }
+.pd-who h2 { font-size: calc(44 * var(--u)); color: var(--ochre); line-height: 1.05; }
+.pd-bio { font-size: calc(21 * var(--u)); line-height: 1.3; font-style: italic; color: var(--cream); margin-top: calc(6 * var(--u)); }
+.pd-say { position: relative; align-self: flex-start; margin-left: calc(26 * var(--u)); max-width: 100%; min-height: calc(30 * var(--u)); background: var(--cream); color: var(--ink); border-radius: calc(14 * var(--u)); padding: calc(10 * var(--u)) calc(18 * var(--u)) calc(11 * var(--u)); font-family: var(--head); font-weight: 700; font-size: calc(25 * var(--u)); line-height: 1.2; box-shadow: 0 calc(6 * var(--u)) calc(16 * var(--u)) rgba(0,0,0,0.45), inset 0 0 0 calc(2 * var(--u)) rgba(58,38,24,0.25); transform-origin: calc(40 * var(--u)) 0; }
+.pd-say:empty { display: none; }
+.pd-say::before { content: ''; position: absolute; left: calc(34 * var(--u)); top: calc(-15 * var(--u)); border: calc(9 * var(--u)) solid transparent; border-bottom: calc(16 * var(--u)) solid var(--cream); border-top: 0; }
+.pd-say .gloss { display: block; font-family: var(--body); font-style: italic; font-weight: 400; font-size: calc(18 * var(--u)); color: #6B4A2E; margin-top: calc(3 * var(--u)); }
+.pd-perk { background: rgba(243,230,200,0.08); border: calc(1.5 * var(--u)) solid rgba(217,164,65,0.45); border-radius: calc(10 * var(--u)); padding: calc(10 * var(--u)) calc(16 * var(--u)); }
+.pd-label { font-family: var(--head); font-weight: 800; font-size: calc(24 * var(--u)); color: var(--ochre); }
+.pd-desc { font-size: calc(21 * var(--u)); line-height: 1.3; margin-top: calc(2 * var(--u)); }
+.pd-stats { display: flex; flex-wrap: wrap; gap: calc(8 * var(--u)) calc(30 * var(--u)); font-size: calc(21 * var(--u)); align-items: center; }
+.pd-stats b { font-family: var(--head); color: var(--cream2); }
+.pd-stats .pips { display: inline-flex; gap: calc(5 * var(--u)); vertical-align: middle; }
+.pd-stats .pips i { width: calc(14 * var(--u)); height: calc(14 * var(--u)); border-radius: 50%; border: calc(2 * var(--u)) solid var(--ochre); }
+.pd-stats .pips i.on { background: var(--ochre); }
+.pd-reason { font-family: var(--head); font-weight: 700; font-size: calc(22 * var(--u)); color: #FFB49E; }
+.pd-actions { display: flex; justify-content: space-between; gap: calc(14 * var(--u)); position: relative; z-index: 1; }
+.pd-actions .btn.hidden { visibility: hidden; }
 .intro4 { width: calc(900 * var(--u)); grid-template-columns: calc(310 * var(--u)) 1fr; }
 .intro4 .pair { display: flex; }
 .intro4 .pair .portrait { width: calc(160 * var(--u)); height: calc(160 * var(--u)); border-color: #B5452B; flex: none; }
@@ -593,3 +629,27 @@ html.phone .intro .right {
   mask-image: linear-gradient(to bottom, #000 calc(100% - 22px), transparent);
 }
 html.phone .intro .actions { padding-top: calc(10 * var(--u)); border-top: 1px solid rgba(217, 164, 65, 0.35); }
+
+/* §23.1 partner pick on phones: the ~700-unit-tall layout, no scrolling */
+html.phone .pick { gap: calc(8 * var(--u)); padding: calc(10 * var(--u)) calc(30 * var(--u) + var(--sr)) calc(10 * var(--u)) calc(30 * var(--u) + var(--sl)); }
+html.phone .pick h1 { font-size: calc(44 * var(--u)); }
+html.phone .pick .pick-sub { font-size: calc(22 * var(--u)); }
+html.phone .pick .pick-sub img { width: calc(44 * var(--u)); height: calc(44 * var(--u)); }
+html.phone .pick-body { gap: calc(28 * var(--u)); }
+html.phone .pick-faces { grid-template-columns: repeat(3, calc(176 * var(--u))); gap: calc(20 * var(--u)) calc(12 * var(--u)); }
+html.phone .pface .portrait { width: calc(140 * var(--u)); height: calc(140 * var(--u)); }
+html.phone .pick-detail { width: calc(640 * var(--u)); min-height: 0; max-height: calc(100dvh - 130 * var(--u)); padding: calc(16 * var(--u)) calc(22 * var(--u)) calc(14 * var(--u)); gap: calc(10 * var(--u)); }
+html.phone .pd-body { gap: calc(9 * var(--u)); overflow-y: auto; overscroll-behavior: contain; }
+html.phone .pd-head .portrait.big { width: calc(110 * var(--u)); height: calc(110 * var(--u)); }
+html.phone .pd-who h2 { font-size: calc(38 * var(--u)); }
+html.phone .pd-bio, html.phone .pd-desc, html.phone .pd-stats { font-size: calc(20 * var(--u)); }
+html.phone .pd-say { font-size: calc(23 * var(--u)); }
+html.phone .pick-hint { min-height: calc(260 * var(--u)); }
+/* narrower phones (16:9, e.g. iPhone SE): a little tighter so the row keeps its side margins */
+@media (max-aspect-ratio: 19/10) {
+  html.phone .pick-faces { grid-template-columns: repeat(3, calc(158 * var(--u))); column-gap: calc(10 * var(--u)); }
+  html.phone .pface .portrait { width: calc(126 * var(--u)); height: calc(126 * var(--u)); }
+  html.phone .pface .nameplate { font-size: calc(20 * var(--u)); }
+  html.phone .pick-detail { width: calc(600 * var(--u)); }
+  html.phone .pick-body { gap: calc(22 * var(--u)); }
+}

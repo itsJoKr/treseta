@@ -29,8 +29,9 @@ describe('manifest', () => {
     expect(Object.keys(m.audio.ambient).length).toBe(2);
     const voice = Object.values(m.audio.voice).reduce((a, v) => a + Object.keys(v).length, 0);
     // 28 common + 2 exclusive per persona (§9.3) + 16 round-4 lines (§22.2) + 4 variants (§22.4) + the §22.5 picks
-    expect(voice).toBe(158);
-    const per = { barba: 52, gazda: 52, mali: 54 } as const;
+    // + 18 partner-pick greetings (§23.2, 6 per persona)
+    expect(voice).toBe(176);
+    const per = { barba: 58, gazda: 58, mali: 60 } as const;
     for (const p of Object.keys(m.audio.voice)) expect(Object.keys(m.audio.voice[p as 'barba']).length).toBe(per[p as 'barba']);
   });
 

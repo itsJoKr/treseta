@@ -2,10 +2,10 @@
   "counts": {
     "sfx_expected": 27,
     "sfx_present": 27,
-    "voice_expected": 150,
-    "voice_present": 150
+    "voice_expected": 176,
+    "voice_present": 176
   },
-  "generated_at": "2026-11-20 12:13:42",
+  "generated_at": "2026-12-07 09:55:49",
   "missing": [],
   "problems": [
     {
@@ -54,6 +54,38 @@
         "sr": 44100,
         "tail_ms": 105.1,
         "tp": -1.1
+      }
+    },
+    {
+      "file": "barba/greet_ive_3",
+      "issues": [
+        "loudness"
+      ],
+      "measured": {
+        "channels": 1,
+        "duration": 4.082,
+        "kbps": 65,
+        "lead_ms": 15.0,
+        "lufs": -16.6,
+        "sr": 44100,
+        "tail_ms": 66.1,
+        "tp": -0.9
+      }
+    },
+    {
+      "file": "barba/greet_luka_3",
+      "issues": [
+        "loudness"
+      ],
+      "measured": {
+        "channels": 1,
+        "duration": 3.647,
+        "kbps": 65,
+        "lead_ms": 24.9,
+        "lufs": -16.7,
+        "sr": 44100,
+        "tail_ms": 79.7,
+        "tp": -1.5
       }
     },
     {
@@ -118,6 +150,22 @@
         "sr": 44100,
         "tail_ms": 83.8,
         "tp": -1.2
+      }
+    },
+    {
+      "file": "mali/greet_tonci_3",
+      "issues": [
+        "true_peak"
+      ],
+      "measured": {
+        "channels": 1,
+        "duration": 3.147,
+        "kbps": 65,
+        "lead_ms": 24.9,
+        "lufs": -16.1,
+        "sr": 44100,
+        "tail_ms": 78.5,
+        "tp": 0.1
       }
     }
   ],
@@ -496,8 +544,8 @@
       "requests": 27
     },
     "tts": {
-      "character_cost": 4444,
-      "requests": 378
+      "character_cost": 5326,
+      "requests": 430
     }
   },
   "voice_files": {
@@ -553,13 +601,13 @@
     },
     "barba/argh": {
       "channels": 1,
-      "duration": 2.145,
-      "kbps": 66,
+      "duration": 0.795,
+      "kbps": 69,
       "lead_ms": 24.9,
-      "lufs": -19.1,
+      "lufs": -18.9,
       "sr": 44100,
-      "tail_ms": 110.0,
-      "tp": -3.7
+      "tail_ms": 41.8,
+      "tp": -6.3
     },
     "barba/asti_sto": {
       "channels": 1,
@@ -620,6 +668,66 @@
       "sr": 44100,
       "tail_ms": 100.0,
       "tp": -1.4
+    },
+    "barba/greet_ive_1": {
+      "channels": 1,
+      "duration": 3.452,
+      "kbps": 65,
+      "lead_ms": 24.9,
+      "lufs": -16.5,
+      "sr": 44100,
+      "tail_ms": 70.0,
+      "tp": -1.2
+    },
+    "barba/greet_ive_2": {
+      "channels": 1,
+      "duration": 4.695,
+      "kbps": 65,
+      "lead_ms": 10.0,
+      "lufs": -16.5,
+      "sr": 44100,
+      "tail_ms": 110.0,
+      "tp": -2.0
+    },
+    "barba/greet_ive_3": {
+      "channels": 1,
+      "duration": 4.082,
+      "kbps": 65,
+      "lead_ms": 15.0,
+      "lufs": -16.6,
+      "sr": 44100,
+      "tail_ms": 66.1,
+      "tp": -0.9
+    },
+    "barba/greet_luka_1": {
+      "channels": 1,
+      "duration": 3.153,
+      "kbps": 65,
+      "lead_ms": 20.0,
+      "lufs": -16.0,
+      "sr": 44100,
+      "tail_ms": 79.8,
+      "tp": -0.5
+    },
+    "barba/greet_luka_2": {
+      "channels": 1,
+      "duration": 4.869,
+      "kbps": 65,
+      "lead_ms": 24.9,
+      "lufs": -16.5,
+      "sr": 44100,
+      "tail_ms": 110.0,
+      "tp": -1.2
+    },
+    "barba/greet_luka_3": {
+      "channels": 1,
+      "duration": 3.647,
+      "kbps": 65,
+      "lead_ms": 24.9,
+      "lufs": -16.7,
+      "sr": 44100,
+      "tail_ms": 79.7,
+      "tp": -1.5
     },
     "barba/grom_te_spanija": {
       "channels": 1,
@@ -761,6 +869,16 @@
       "tail_ms": 100.0,
       "tp": -3.6
     },
+    "barba/kurac_lisine": {
+      "channels": 1,
+      "duration": 2.35,
+      "kbps": 65,
+      "lead_ms": 24.9,
+      "lufs": -15.9,
+      "sr": 44100,
+      "tail_ms": 110.0,
+      "tp": -1.6
+    },
     "barba/lipo_daj_ovamo": {
       "channels": 1,
       "duration": 3.867,
@@ -833,13 +951,13 @@
     },
     "barba/pff": {
       "channels": 1,
-      "duration": 1.128,
-      "kbps": 68,
+      "duration": 0.64,
+      "kbps": 71,
       "lead_ms": 24.9,
-      "lufs": -19.0,
+      "lufs": -18.9,
       "sr": 44100,
-      "tail_ms": 110.0,
-      "tp": -4.9
+      "tail_ms": 51.4,
+      "tp": -3.8
     },
     "barba/pizda_ti_materina": {
       "channels": 1,
@@ -890,6 +1008,16 @@
       "sr": 44100,
       "tail_ms": 82.1,
       "tp": -1.4
+    },
+    "barba/smrdis_bakalar": {
+      "channels": 1,
+      "duration": 1.841,
+      "kbps": 66,
+      "lead_ms": 20.0,
+      "lufs": -16.0,
+      "sr": 44100,
+      "tail_ms": 110.0,
+      "tp": -1.3
     },
     "barba/srice_nima": {
       "channels": 1,
@@ -1053,13 +1181,13 @@
     },
     "gazda/argh": {
       "channels": 1,
-      "duration": 2.076,
-      "kbps": 66,
+      "duration": 0.76,
+      "kbps": 70,
       "lead_ms": 24.9,
-      "lufs": -19.0,
+      "lufs": -18.9,
       "sr": 44100,
-      "tail_ms": 110.0,
-      "tp": -3.3
+      "tail_ms": 46.7,
+      "tp": -6.3
     },
     "gazda/asti_sto": {
       "channels": 1,
@@ -1120,6 +1248,66 @@
       "sr": 44100,
       "tail_ms": 110.0,
       "tp": -1.7
+    },
+    "gazda/greet_jure_1": {
+      "channels": 1,
+      "duration": 3.607,
+      "kbps": 65,
+      "lead_ms": 24.9,
+      "lufs": -16.3,
+      "sr": 44100,
+      "tail_ms": 100.0,
+      "tp": -1.1
+    },
+    "gazda/greet_jure_2": {
+      "channels": 1,
+      "duration": 3.153,
+      "kbps": 65,
+      "lead_ms": 20.0,
+      "lufs": -16.3,
+      "sr": 44100,
+      "tail_ms": 110.0,
+      "tp": -1.6
+    },
+    "gazda/greet_jure_3": {
+      "channels": 1,
+      "duration": 2.784,
+      "kbps": 65,
+      "lead_ms": 15.0,
+      "lufs": -16.0,
+      "sr": 44100,
+      "tail_ms": 110.0,
+      "tp": -1.1
+    },
+    "gazda/greet_stipe_1": {
+      "channels": 1,
+      "duration": 3.428,
+      "kbps": 65,
+      "lead_ms": 24.9,
+      "lufs": -16.2,
+      "sr": 44100,
+      "tail_ms": 70.5,
+      "tp": -1.2
+    },
+    "gazda/greet_stipe_2": {
+      "channels": 1,
+      "duration": 3.571,
+      "kbps": 65,
+      "lead_ms": 10.0,
+      "lufs": -16.0,
+      "sr": 44100,
+      "tail_ms": 104.1,
+      "tp": -1.0
+    },
+    "gazda/greet_stipe_3": {
+      "channels": 1,
+      "duration": 3.278,
+      "kbps": 65,
+      "lead_ms": 10.0,
+      "lufs": -15.9,
+      "sr": 44100,
+      "tail_ms": 110.0,
+      "tp": -1.1
     },
     "gazda/grom_te_spanija": {
       "channels": 1,
@@ -1211,6 +1399,16 @@
       "tail_ms": 80.1,
       "tp": -2.5
     },
+    "gazda/kartu_izmisli": {
+      "channels": 1,
+      "duration": 2.431,
+      "kbps": 66,
+      "lead_ms": 5.0,
+      "lufs": -16.0,
+      "sr": 44100,
+      "tail_ms": 106.1,
+      "tp": -2.3
+    },
     "gazda/ko_je_misaja": {
       "channels": 1,
       "duration": 1.582,
@@ -1250,6 +1448,16 @@
       "sr": 44100,
       "tail_ms": 110.0,
       "tp": -1.4
+    },
+    "gazda/kurac_lisine": {
+      "channels": 1,
+      "duration": 2.225,
+      "kbps": 66,
+      "lead_ms": 24.9,
+      "lufs": -16.0,
+      "sr": 44100,
+      "tail_ms": 110.0,
+      "tp": -1.6
     },
     "gazda/lipo_daj_ovamo": {
       "channels": 1,
@@ -1323,13 +1531,13 @@
     },
     "gazda/pff": {
       "channels": 1,
-      "duration": 1.552,
-      "kbps": 67,
+      "duration": 0.64,
+      "kbps": 71,
       "lead_ms": 24.9,
-      "lufs": -19.0,
+      "lufs": -19.1,
       "sr": 44100,
-      "tail_ms": 100.1,
-      "tp": -1.8
+      "tail_ms": 46.4,
+      "tp": -3.3
     },
     "gazda/pizda_ti_materina": {
       "channels": 1,
@@ -1553,13 +1761,13 @@
     },
     "mali/argh": {
       "channels": 1,
-      "duration": 2.155,
-      "kbps": 66,
+      "duration": 0.825,
+      "kbps": 69,
       "lead_ms": 24.9,
       "lufs": -19.0,
       "sr": 44100,
-      "tail_ms": 110.0,
-      "tp": -4.6
+      "tail_ms": 46.8,
+      "tp": -7.8
     },
     "mali/asti_sto": {
       "channels": 1,
@@ -1621,6 +1829,66 @@
       "tail_ms": 100.0,
       "tp": -1.5
     },
+    "mali/greet_dino_1": {
+      "channels": 1,
+      "duration": 2.493,
+      "kbps": 66,
+      "lead_ms": 10.0,
+      "lufs": -16.0,
+      "sr": 44100,
+      "tail_ms": 103.8,
+      "tp": -1.0
+    },
+    "mali/greet_dino_2": {
+      "channels": 1,
+      "duration": 2.789,
+      "kbps": 65,
+      "lead_ms": 20.0,
+      "lufs": -16.0,
+      "sr": 44100,
+      "tail_ms": 65.2,
+      "tp": -1.1
+    },
+    "mali/greet_dino_3": {
+      "channels": 1,
+      "duration": 3.646,
+      "kbps": 65,
+      "lead_ms": 10.0,
+      "lufs": -16.2,
+      "sr": 44100,
+      "tail_ms": 93.6,
+      "tp": -1.2
+    },
+    "mali/greet_tonci_1": {
+      "channels": 1,
+      "duration": 1.427,
+      "kbps": 67,
+      "lead_ms": 5.0,
+      "lufs": -16.0,
+      "sr": 44100,
+      "tail_ms": 110.0,
+      "tp": -1.2
+    },
+    "mali/greet_tonci_2": {
+      "channels": 1,
+      "duration": 2.786,
+      "kbps": 65,
+      "lead_ms": 10.0,
+      "lufs": -16.2,
+      "sr": 44100,
+      "tail_ms": 107.4,
+      "tp": -1.4
+    },
+    "mali/greet_tonci_3": {
+      "channels": 1,
+      "duration": 3.147,
+      "kbps": 65,
+      "lead_ms": 24.9,
+      "lufs": -16.1,
+      "sr": 44100,
+      "tail_ms": 78.5,
+      "tp": 0.1
+    },
     "mali/grom_te_spanija": {
       "channels": 1,
       "duration": 1.751,
@@ -1630,6 +1898,16 @@
       "sr": 44100,
       "tail_ms": 110.0,
       "tp": -3.3
+    },
+    "mali/idi_u_kurac": {
+      "channels": 1,
+      "duration": 1.143,
+      "kbps": 67,
+      "lead_ms": 10.0,
+      "lufs": -16.0,
+      "sr": 44100,
+      "tail_ms": 70.7,
+      "tp": -2.5
     },
     "mali/igraj_vise": {
       "channels": 1,
@@ -1701,6 +1979,16 @@
       "tail_ms": 100.1,
       "tp": -2.4
     },
+    "mali/jebi_se_karte": {
+      "channels": 1,
+      "duration": 2.021,
+      "kbps": 66,
+      "lead_ms": 24.9,
+      "lufs": -16.0,
+      "sr": 44100,
+      "tail_ms": 110.0,
+      "tp": -2.2
+    },
     "mali/joj": {
       "channels": 1,
       "duration": 2.569,
@@ -1760,6 +2048,16 @@
       "sr": 44100,
       "tail_ms": 103.8,
       "tp": -2.2
+    },
+    "mali/kurac_lisine": {
+      "channels": 1,
+      "duration": 2.115,
+      "kbps": 66,
+      "lead_ms": 24.9,
+      "lufs": -15.9,
+      "sr": 44100,
+      "tail_ms": 89.3,
+      "tp": -1.7
     },
     "mali/lipo_daj_ovamo": {
       "channels": 1,
@@ -1821,6 +2119,16 @@
       "tail_ms": 65.2,
       "tp": -1.7
     },
+    "mali/odjebi_tricon": {
+      "channels": 1,
+      "duration": 1.607,
+      "kbps": 67,
+      "lead_ms": 20.0,
+      "lufs": -16.0,
+      "sr": 44100,
+      "tail_ms": 110.0,
+      "tp": -1.5
+    },
     "mali/oho": {
       "channels": 1,
       "duration": 0.868,
@@ -1843,13 +2151,13 @@
     },
     "mali/pff": {
       "channels": 1,
-      "duration": 1.517,
-      "kbps": 67,
-      "lead_ms": 24.9,
+      "duration": 0.605,
+      "kbps": 72,
+      "lead_ms": 20.0,
       "lufs": -19.1,
       "sr": 44100,
-      "tail_ms": 75.1,
-      "tp": -1.8
+      "tail_ms": 41.3,
+      "tp": -4.2
     },
     "mali/pizda_ti_materina": {
       "channels": 1,
@@ -2252,6 +2560,120 @@
           "similarity": 1.0,
           "stt": "Gledaj i uči mali.",
           "take": "gledaj_i_uci_t2.mp3"
+        }
+      ]
+    },
+    "barba/greet_ive_1": {
+      "score": 0.951,
+      "status": "made",
+      "take": "greet_ive_1_t2.mp3",
+      "takes": [
+        {
+          "score": 0.924,
+          "similarity": 0.9176470588235294,
+          "stt": "Znaš, če sam čuje o njima? Sidi, pa ću ti reće.",
+          "take": "greet_ive_1_t1.mp3"
+        },
+        {
+          "score": 0.951,
+          "similarity": 0.9411764705882353,
+          "stt": "Znaš, ča sam čuje o njima? Sidi, pa ću ti reću.",
+          "take": "greet_ive_1_t2.mp3"
+        }
+      ]
+    },
+    "barba/greet_ive_2": {
+      "score": 0.977,
+      "status": "made",
+      "take": "greet_ive_2_t2.mp3",
+      "takes": [
+        {
+          "score": 0.916,
+          "similarity": 0.90625,
+          "stt": "Hrm, imaš pismo! Šalim se! Ajde, mišaj!",
+          "take": "greet_ive_2_t1.mp3"
+        },
+        {
+          "score": 0.977,
+          "similarity": 0.9666666666666667,
+          "stt": "Imaš pismo, šarin se. Ajde, mišaj.",
+          "take": "greet_ive_2_t2.mp3"
+        }
+      ]
+    },
+    "barba/greet_ive_3": {
+      "score": 0.928,
+      "status": "made",
+      "take": "greet_ive_3_t1.mp3",
+      "takes": [
+        {
+          "score": 0.928,
+          "similarity": 0.9176470588235294,
+          "stt": "Ja vidim što oni imaju u ruci. Ne pitaj kako.",
+          "take": "greet_ive_3_t1.mp3"
+        },
+        {
+          "score": 0.928,
+          "similarity": 0.9176470588235294,
+          "stt": "Ja vidim što oni imaju u ruci. Ne pitaj kako.",
+          "take": "greet_ive_3_t2.mp3"
+        }
+      ]
+    },
+    "barba/greet_luka_1": {
+      "score": 0.928,
+      "status": "made",
+      "take": "greet_luka_1_t2.mp3",
+      "takes": [
+        {
+          "score": 0.889,
+          "similarity": 0.8787878787878788,
+          "stt": "Sinko, znash li ti i igra ti trešeće?",
+          "take": "greet_luka_1_t1.mp3"
+        },
+        {
+          "score": 0.928,
+          "similarity": 0.9180327868852459,
+          "stt": "Sinko, znašeti i igrati trešete.",
+          "take": "greet_luka_1_t2.mp3"
+        }
+      ]
+    },
+    "barba/greet_luka_2": {
+      "score": 0.89,
+      "status": "made",
+      "take": "greet_luka_2_t2.mp3",
+      "takes": [
+        {
+          "score": 0.837,
+          "similarity": 0.8674698795180723,
+          "stt": "Ajde, CD. Samo mi na moj bacacavša bez veze.",
+          "take": "greet_luka_2_t1.mp3"
+        },
+        {
+          "score": 0.89,
+          "similarity": 0.9156626506024096,
+          "stt": "Ajde CD, samo mi ne moj baca taša bez veze.",
+          "take": "greet_luka_2_t2.mp3"
+        }
+      ]
+    },
+    "barba/greet_luka_3": {
+      "score": 0.856,
+      "status": "made",
+      "take": "greet_luka_3_t2.mp3",
+      "takes": [
+        {
+          "score": 0.831,
+          "similarity": 0.8205128205128205,
+          "stt": "Ja pandim svaku kartu 5. Ti samo igrej.",
+          "take": "greet_luka_3_t1.mp3"
+        },
+        {
+          "score": 0.856,
+          "similarity": 0.8461538461538461,
+          "stt": "Ja pandim svaku kartu 5. Ti samo igraj.",
+          "take": "greet_luka_3_t2.mp3"
         }
       ]
     },
@@ -3327,6 +3749,120 @@
         }
       ]
     },
+    "gazda/greet_jure_1": {
+      "score": 0.903,
+      "status": "made",
+      "take": "greet_jure_1_t2.mp3",
+      "takes": [
+        {
+          "score": 0.84,
+          "similarity": 0.8301886792452831,
+          "stt": "Svihdi, svihdi. Sve idemo crtu.",
+          "take": "greet_jure_1_t1.mp3"
+        },
+        {
+          "score": 0.903,
+          "similarity": 0.8928571428571429,
+          "stt": "Svijedi, svijedi. Sve ide na crtu.",
+          "take": "greet_jure_1_t2.mp3"
+        }
+      ]
+    },
+    "gazda/greet_jure_2": {
+      "score": 1.01,
+      "status": "made",
+      "take": "greet_jure_2_t1.mp3",
+      "takes": [
+        {
+          "score": 1.01,
+          "similarity": 1.0,
+          "stt": "Ajde, ali ako izgubimo, ti plaćaš rundu.",
+          "take": "greet_jure_2_t1.mp3"
+        },
+        {
+          "score": 0.996,
+          "similarity": 0.9863013698630136,
+          "stt": "Ajde, ali ako izgubimo, ti paćaš rundu.",
+          "take": "greet_jure_2_t2.mp3"
+        }
+      ]
+    },
+    "gazda/greet_jure_3": {
+      "score": 0.98,
+      "status": "made",
+      "take": "greet_jure_3_t1.mp3",
+      "takes": [
+        {
+          "score": 0.98,
+          "similarity": 0.9696969696969697,
+          "stt": "Sam non za stolon se ne gubi. Ajmo!",
+          "take": "greet_jure_3_t1.mp3"
+        },
+        {
+          "score": 0.964,
+          "similarity": 0.9538461538461539,
+          "stt": "Samron za stolon se ne gubi. Ajmo!",
+          "take": "greet_jure_3_t2.mp3"
+        }
+      ]
+    },
+    "gazda/greet_stipe_1": {
+      "score": 1.01,
+      "status": "made",
+      "take": "greet_stipe_1_t1.mp3",
+      "takes": [
+        {
+          "score": 1.01,
+          "similarity": 1.0,
+          "stt": "Polako. Polako. Kamen po kamen.",
+          "take": "greet_stipe_1_t1.mp3"
+        },
+        {
+          "score": 1.01,
+          "similarity": 1.0,
+          "stt": "Polako. Polako. Kamen po kamen.",
+          "take": "greet_stipe_1_t2.mp3"
+        }
+      ]
+    },
+    "gazda/greet_stipe_2": {
+      "score": 0.983,
+      "status": "made",
+      "take": "greet_stipe_2_t2.mp3",
+      "takes": [
+        {
+          "score": 0.956,
+          "similarity": 0.9459459459459459,
+          "stt": "Ja me pričam puno, ja zidan. Ajde, igraj.",
+          "take": "greet_stipe_2_t1.mp3"
+        },
+        {
+          "score": 0.983,
+          "similarity": 0.972972972972973,
+          "stt": "Ja ne pričam puno. Ja zidan. Ajde, igraj.",
+          "take": "greet_stipe_2_t2.mp3"
+        }
+      ]
+    },
+    "gazda/greet_stipe_3": {
+      "score": 1.01,
+      "status": "made",
+      "take": "greet_stipe_3_t1.mp3",
+      "takes": [
+        {
+          "score": 1.01,
+          "similarity": 1.0,
+          "stt": "Zadnju ruku ostavi meni. Tu ja zatvaran mur.",
+          "take": "greet_stipe_3_t1.mp3"
+        },
+        {
+          "score": 1.01,
+          "similarity": 1.0,
+          "stt": "Zadnju ruku ostavi meni. Tu ja zatvaran mur.",
+          "take": "greet_stipe_3_t2.mp3"
+        }
+      ]
+    },
     "gazda/grom_te_spanija": {
       "score": 1.016,
       "status": "made",
@@ -4396,6 +4932,120 @@
           "similarity": 1.0,
           "stt": "Gledaj i uči, mali.",
           "take": "gledaj_i_uci_t2.mp3"
+        }
+      ]
+    },
+    "mali/greet_dino_1": {
+      "score": 0.995,
+      "status": "made",
+      "take": "greet_dino_1_t2.mp3",
+      "takes": [
+        {
+          "score": 0.981,
+          "similarity": 0.9705882352941176,
+          "stt": "Eee, Lipo te vidit! Rakija je na mene!",
+          "take": "greet_dino_1_t1.mp3"
+        },
+        {
+          "score": 0.995,
+          "similarity": 0.9850746268656716,
+          "stt": "Ej, lipo te vidit! Rakija je na mene!",
+          "take": "greet_dino_1_t2.mp3"
+        }
+      ]
+    },
+    "mali/greet_dino_2": {
+      "score": 1.01,
+      "status": "made",
+      "take": "greet_dino_2_t2.mp3",
+      "takes": [
+        {
+          "score": 0.997,
+          "similarity": 0.9866666666666667,
+          "stt": "Ajde brzo brate! Cure me čekaju narivi!",
+          "take": "greet_dino_2_t1.mp3"
+        },
+        {
+          "score": 1.01,
+          "similarity": 1.0,
+          "stt": "Ajde brzo brate! Cure me čekaju na rivi!",
+          "take": "greet_dino_2_t2.mp3"
+        }
+      ]
+    },
+    "mali/greet_dino_3": {
+      "score": 1.01,
+      "status": "made",
+      "take": "greet_dino_3_t1.mp3",
+      "takes": [
+        {
+          "score": 1.01,
+          "similarity": 1.0,
+          "stt": "Konobar, dvi rakije, danas mi dobivamo.",
+          "take": "greet_dino_3_t1.mp3"
+        },
+        {
+          "score": 0.983,
+          "similarity": 0.972972972972973,
+          "stt": "Konobar, dvije rakije. Danas mi dobivamo.",
+          "take": "greet_dino_3_t2.mp3"
+        }
+      ]
+    },
+    "mali/greet_tonci_1": {
+      "score": 1.05,
+      "status": "made",
+      "take": "greet_tonci_1_t1.mp3",
+      "takes": [
+        {
+          "score": 1.05,
+          "similarity": 1.0,
+          "stt": "Ajde! Idemo igrat!",
+          "take": "greet_tonci_1_t1.mp3"
+        },
+        {
+          "score": 1.05,
+          "similarity": 1.0,
+          "stt": "Ajde! Idemo igrat!",
+          "take": "greet_tonci_1_t2.mp3"
+        }
+      ]
+    },
+    "mali/greet_tonci_2": {
+      "score": 0.927,
+      "status": "made",
+      "take": "greet_tonci_2_t2.mp3",
+      "takes": [
+        {
+          "score": 0.89,
+          "similarity": 0.88,
+          "stt": "Ajde i jebemu! Misljaj karte!",
+          "take": "greet_tonci_2_t1.mp3"
+        },
+        {
+          "score": 0.927,
+          "similarity": 0.9166666666666666,
+          "stt": "Ajde i jebemu, misaj karte!",
+          "take": "greet_tonci_2_t2.mp3"
+        }
+      ]
+    },
+    "mali/greet_tonci_3": {
+      "score": 0.997,
+      "status": "made",
+      "take": "greet_tonci_3_t2.mp3",
+      "takes": [
+        {
+          "score": 0.933,
+          "similarity": 0.9230769230769231,
+          "stt": "Ti samo igraj, a ja ću ako žad za obojcu.",
+          "take": "greet_tonci_3_t1.mp3"
+        },
+        {
+          "score": 0.997,
+          "similarity": 0.987012987012987,
+          "stt": "Ti samo igraj, a ja ću akužat za obojcu.",
+          "take": "greet_tonci_3_t2.mp3"
         }
       ]
     },

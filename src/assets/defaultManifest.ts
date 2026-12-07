@@ -4,6 +4,7 @@ import { RANKS, rankFile, SUITS } from '../game/cards';
 import { FORA_IDS } from '../game/fore';
 import type { OpponentId, PersonaId, Suit } from '../game/types';
 import { UKRAS_IDS } from '../game/ukrasi';
+import { greetingsForPersona } from '../data/greetings';
 import { linesForPersona } from '../data/voiceLines';
 
 export type SfxId =
@@ -53,6 +54,8 @@ export function buildDefaultManifest(): AssetManifest {
   for (const p of ['barba', 'gazda', 'mali'] as PersonaId[]) {
     voice[p] = {};
     for (const l of linesForPersona(p)) voice[p][l.id] = `audio/voice/${p}/${l.id}.mp3`;
+    // §23.2 partner-pick greetings
+    for (const g of greetingsForPersona(p)) voice[p][g.id] = `audio/voice/${p}/${g.id}.mp3`;
   }
   return {
     version: 1,

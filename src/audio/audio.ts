@@ -83,9 +83,10 @@ export class AudioManager {
 
   async preloadVoice(persona: PersonaId): Promise<void> {
     if (!this.enabled) return;
-    const v = this.assets.manifest.audio.voice[persona] ?? {};
-    await Promise.all(Object.values(v).map((rel) => this.fetchRaw(rel)));
-    if (this.ctx) await Promise.all(Object.values(v).map((rel) => this.buffer(rel)));
+    // the partner-pick greetings (§23.2) are never said in a match
+    const v = Object.entries(this.assets.manifest.audio.voice[persona] ?? {}).filter(([id]) => !id.startsWith('greet_')).map(([, rel]) => rel);
+    await Promise.all(v.map((rel) => this.fetchRaw(rel)));
+    if (this.ctx) await Promise.all(v.map((rel) => this.buffer(rel)));
   }
 
   /**

@@ -273,7 +273,13 @@
         "ko_je_misaja_2": "audio/voice/barba/ko_je_misaja_2.mp3",
         "ko_je_misaja_3": "audio/voice/barba/ko_je_misaja_3.mp3",
         "smrdis_bakalar": "audio/voice/barba/smrdis_bakalar.mp3",
-        "kurac_lisine": "audio/voice/barba/kurac_lisine.mp3"
+        "kurac_lisine": "audio/voice/barba/kurac_lisine.mp3",
+        "greet_ive_1": "audio/voice/barba/greet_ive_1.mp3",
+        "greet_ive_2": "audio/voice/barba/greet_ive_2.mp3",
+        "greet_ive_3": "audio/voice/barba/greet_ive_3.mp3",
+        "greet_luka_1": "audio/voice/barba/greet_luka_1.mp3",
+        "greet_luka_2": "audio/voice/barba/greet_luka_2.mp3",
+        "greet_luka_3": "audio/voice/barba/greet_luka_3.mp3"
       },
       "gazda": {
         "jebem_ti_mliko": "audio/voice/gazda/jebem_ti_mliko.mp3",
@@ -327,7 +333,13 @@
         "ko_je_misaja_2": "audio/voice/gazda/ko_je_misaja_2.mp3",
         "ko_je_misaja_3": "audio/voice/gazda/ko_je_misaja_3.mp3",
         "kartu_izmisli": "audio/voice/gazda/kartu_izmisli.mp3",
-        "kurac_lisine": "audio/voice/gazda/kurac_lisine.mp3"
+        "kurac_lisine": "audio/voice/gazda/kurac_lisine.mp3",
+        "greet_jure_1": "audio/voice/gazda/greet_jure_1.mp3",
+        "greet_jure_2": "audio/voice/gazda/greet_jure_2.mp3",
+        "greet_jure_3": "audio/voice/gazda/greet_jure_3.mp3",
+        "greet_stipe_1": "audio/voice/gazda/greet_stipe_1.mp3",
+        "greet_stipe_2": "audio/voice/gazda/greet_stipe_2.mp3",
+        "greet_stipe_3": "audio/voice/gazda/greet_stipe_3.mp3"
       },
       "mali": {
         "jebem_ti_mliko": "audio/voice/mali/jebem_ti_mliko.mp3",
@@ -383,7 +395,13 @@
         "idi_u_kurac": "audio/voice/mali/idi_u_kurac.mp3",
         "odjebi_tricon": "audio/voice/mali/odjebi_tricon.mp3",
         "jebi_se_karte": "audio/voice/mali/jebi_se_karte.mp3",
-        "kurac_lisine": "audio/voice/mali/kurac_lisine.mp3"
+        "kurac_lisine": "audio/voice/mali/kurac_lisine.mp3",
+        "greet_tonci_1": "audio/voice/mali/greet_tonci_1.mp3",
+        "greet_tonci_2": "audio/voice/mali/greet_tonci_2.mp3",
+        "greet_tonci_3": "audio/voice/mali/greet_tonci_3.mp3",
+        "greet_dino_1": "audio/voice/mali/greet_dino_1.mp3",
+        "greet_dino_2": "audio/voice/mali/greet_dino_2.mp3",
+        "greet_dino_3": "audio/voice/mali/greet_dino_3.mp3"
       }
     }
   }

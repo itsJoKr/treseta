@@ -2594,3 +2594,49 @@ Audio (`tools/audio/generate_audio.py`):
 - **Tempo.** Lines from row 35 on, their variants and the re-worded `ko_je_misaja` are played 12% faster (ffmpeg `atempo` 1.12, pitch kept). eleven_v4 ignores `voice_settings.speed`.
 - **Interjections** (rows 45–50) stay at normal speed, normalised to −19 LUFS instead of −16.
 - **Grunts.** The model says them as a groan plus the word, so `argh` and `pff` keep only their loudest burst (about 0.6–0.8 s).
+
+## §23 Partner pick: faces, details and greetings
+
+### 23.1 The screen (`src/ui/partnerPick.ts`)
+
+The partner pick (§18.4) used to show six parchment cards with the full perk text. It is now a row of faces:
+
+- **Left: a 3 × 2 grid of faces.** Each tile has a round portrait and a nameplate. Characters the player can't pick are still shown:
+  - one who sits with the opponents gets a red ring and "Sidi s njima";
+  - a locked one is darkened with "Zaključan";
+  - one with the same voice as an opponent is dimmed with "Isti glas".
+- **Right: a detail panel**, empty ("Klikni na lice") until a face is tapped. Tapping any face selects it. The panel then shows:
+  - the big portrait, name and bio;
+  - the perk (name and description);
+  - how he plays (`playStyle(aggression)`) and his skill (tier as 1–4 pips);
+  - a speech bubble with what he just said (the gloss under it when subtitles are on).
+- **Buttons.** "Sidi s njim" confirms. It is shown only for a valid partner; otherwise the panel shows the reason. "Odustani" goes back to the map.
+- **The greeting.** Tapping a face plays one of that character's three greetings (§23.2) in his persona's voice at his `rate`, with a talking pulse on the face. The line is never the one he said last. Tapping another face stops the current line. Opponents and locked characters greet you too, so the player gets to know the voices. All 18 files are fetched and decoded when the screen opens, so the first tap is not silent.
+- **Phones.** The grid and the panel fit in the ~700-unit-tall phone layout without scrolling. The title shrinks and the portraits get smaller.
+
+### 23.2 Greetings (18 lines: 3 per partner character)
+
+Recorded in the character's persona voice like the rows of §9.3. They are numbered from 61 on, so they get the 12% tempo of §22.5, and are normalised to −16 LUFS. Files are `audio/voice/<persona>/<id>.mp3`. The data is in `src/data/greetings.ts`; they are never used in a match. The user's lines are verbatim (the first two of Tonči and the first of Luka).
+
+| # | id | character | persona | TTS text | gloss (EN subtitle) |
+|---|---|---|---|---|---|
+| 61 | `greet_tonci_1` | tonci | mali | `[excited] Ajde, idemo igrat!` | "Come on, let's play!" |
+| 62 | `greet_tonci_2` | tonci | mali | `[laughs] Ajde jebemu, mišaj karte!` | "Come on, damn it, shuffle the cards!" |
+| 63 | `greet_tonci_3` | tonci | mali | `[mischievously] Ti samo igraj, a ja ću akužat za obojicu!` | "You just play, I'll do the declaring for both of us!" |
+| 64 | `greet_dino_1` | dino | mali | `[cheerful] E, lipo te vidit! Rakija je na mene.` | "Hey, good to see you! The rakija's on me." |
+| 65 | `greet_dino_2` | dino | mali | `[mischievously] Ajde brzo, brate, cure me čekaju na rivi!` | "Quick, bro, the girls are waiting for me on the riva!" |
+| 66 | `greet_dino_3` | dino | mali | `[laughs] Konobar, dvi rakije! Danas mi dobivamo.` | "Waiter, two rakijas! Today we win." |
+| 67 | `greet_jure_1` | jure | gazda | `[laughs] Sidi, sidi... sve ide na crtu!` | "Sit, sit... it all goes on the tab!" |
+| 68 | `greet_jure_2` | jure | gazda | `[gruff] Ajde, ali ako izgubimo, ti plaćaš rundu!` | "Fine, but if we lose, you buy the round!" |
+| 69 | `greet_jure_3` | jure | gazda | `[proudly] Sa mnon za stolon se ne gubi. Ajmo!` | "With me at the table, nobody loses. Let's go!" |
+| 70 | `greet_stipe_1` | stipe | gazda | `[calm] Polako, polako... kamen po kamen.` | "Easy, easy... stone by stone." |
+| 71 | `greet_stipe_2` | stipe | gazda | `Ja ne pričan puno. Ja zidan. Ajde, igraj.` | "I don't talk much. I build. Come on, play." |
+| 72 | `greet_stipe_3` | stipe | gazda | `[confident] Zadnju ruku ostavi meni. Tu ja zatvaran mur.` | "Leave the last trick to me. That's where I close the wall." |
+| 73 | `greet_ive_1` | ive | barba | `[whispers] Znaš ča san čuja o njima? Sidi, pa ću ti reć.` | "Know what I heard about them? Sit down and I'll tell you." |
+| 74 | `greet_ive_2` | ive | barba | `[laughs] Imaš pismo! Šalin se... ajde, mišaj.` | "You've got mail! Just kidding... come on, shuffle." |
+| 75 | `greet_ive_3` | ive | barba | `[mischievously] Ja vidin ča oni imaju u ruci. Ne pitaj kako.` | "I see what they've got in hand. Don't ask how." |
+| 76 | `greet_luka_1` | luka | barba | `Sinko, znaš li ti igrati trešete?` | "Son, do you even know how to play trešeta?" |
+| 77 | `greet_luka_2` | luka | barba | `[grumbling] Ajde, sidi... samo mi nemoj bacat aša bez veze!` | "Come on, sit down... just don't throw your ace away for nothing!" |
+| 78 | `greet_luka_3` | luka | barba | `[calm] Ja pamtin svaku kartu, sinko. Ti samo igraj.` | "I remember every card, son. You just play." |
+
+Files: barba 52 + 6 = 58, gazda 52 + 6 = 58, mali 54 + 6 = 60, so 176 voice files in all.

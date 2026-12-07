@@ -456,7 +456,7 @@ class App {
     };
     const pre = FLAGS.partner as CharacterId | undefined;
     if (pre && valid.includes(pre) && FLAGS.autonav) { pick(pre); return; }
-    const el = partnerPick({ ladderIndex: this.run4.ladderIndex, unlocked: this.run4.unlocked, valid, onPick: pick, onBack: () => this.showMap4() });
+    const el = partnerPick({ ladderIndex: this.run4.ladderIndex, unlocked: this.run4.unlocked, valid, audio: this.audio, subtitles: this.settings.subtitles, onPick: pick, onBack: () => this.showMap4() });
     void this.ov.show(el);
     if (FLAGS.autonav && valid.length) void wait(600).then(() => { if (this.screen === 'pick') pick(valid[0]); });
   }
